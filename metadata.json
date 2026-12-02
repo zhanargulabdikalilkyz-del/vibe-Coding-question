@@ -1,0 +1,8 @@
+{
+  "name": "Vibe Coding Challenge",
+  "description": "An interactive Kahoot-inspired educational quiz game to master Vibe Coding glossary terms, concepts, and real-world workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
